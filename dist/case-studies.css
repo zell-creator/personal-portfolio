@@ -726,34 +726,6 @@ h1,h2,h3,h4,p,figure {
   background: #c9f3f5;
 }
 
-.case-footer {
-  padding: 23px 0;
-  background: var(--deep);
-  color: #fff;
-}
-
-.case-footer .container {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-}
-
-.case-footer p {
-  margin-right: auto;
-  color: #b5f0f2;
-  font: 700 12px Roboto,Arial,sans-serif;
-  letter-spacing: .08em;
-}
-
-.case-footer a {
-  color: #deeff0;
-  font-size: 12px;
-  text-decoration: none;
-}
-
-.case-footer a:hover {
-  color: var(--aqua);
-}
 
 @media(max-width:900px) {
   .container {
@@ -1549,4 +1521,132 @@ h1,h2,h3,h4,p,figure {
 .cv-button:hover {
   background: #b9eff3;
   color: #073d4b;
+}
+
+
+/* Keep the Case Studies footer visually matched to the homepage footer. */
+.site-footer {
+  padding-bottom: 30px;
+  background: #001c24;
+  color: #fff;
+}
+
+.site-footer .container {
+  width: calc(100% - 104px);
+  max-width: 1120px;
+}
+
+.platforms {
+  display: grid;
+  grid-template-columns: repeat(6,minmax(0,1fr));
+  align-items: center;
+  gap: 0;
+  list-style: none;
+  margin: 0;
+  padding: 30px 0 33px;
+}
+
+.platforms li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 0;
+  padding-inline: 12px;
+  border-right: 1px solid #c0dce1;
+}
+
+.platforms li:first-child { padding-left: 0; }
+.platforms li:last-child { padding-right: 0; border-right: 0; }
+
+.platforms img {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.platforms span {
+  font-size: 18px;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.platform-wordpress span { font-family: Georgia,serif; font-variant: small-caps; }
+.platform-wix span { font-size: 34px; font-weight: 600; letter-spacing: -2px; }
+.platform-hubspot span { font-weight: 600; }
+.platform-hubspot img { width: 22px; height: 22px; }
+.platform-squarespace span { font: 13px/1.1 Arial,sans-serif; text-transform: uppercase; }
+.platform-shopify span { font-size: 23px; font-style: italic; font-weight: 700; }
+.platform-woocommerce img { width: 136px; height: 28px; }
+.platform-woocommerce span { display: none; }
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 22px;
+}
+
+.site-footer .identity { display: flex; flex-direction: column; text-decoration: none; }
+.site-footer .name {
+  font: 500 23px/1.2 Roboto,Arial,sans-serif;
+  letter-spacing: .2px;
+}
+.site-footer .profession {
+  margin-top: 3px;
+  color: #b8ebee;
+  font: 500 clamp(10px,1.32vw,14px)/1.6 Roboto,Arial,sans-serif;
+}
+
+.site-footer .linkedin-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 7px;
+}
+
+.site-footer .linkedin-link img { width: 29px; height: 29px; object-fit: contain; }
+
+@media (max-width: 1000px) and (min-width: 701px) {
+  .site-footer .container { width: calc(100% - 82px); }
+  .platforms li { padding-inline: 12px; }
+  .platforms img { width: 23px; height: 23px; }
+  .platforms span { font-size: 14px; }
+  .platform-wix span { font-size: 28px; }
+  .platform-squarespace span { font-size: 10px; }
+  .platform-shopify span { font-size: 18px; }
+  .platform-woocommerce span { font-size: 10px; }
+  .platform-woocommerce img { width: 110px; height: 25px; }
+  .platforms { padding-block: 26px 29px; }
+  .site-footer { padding-bottom: 26px; }
+}
+
+@media (max-width: 700px) {
+  .site-footer .container { width: calc(100% - 40px); }
+  .site-footer { padding-bottom: 27px; }
+  .platforms {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 20px 0;
+    padding-block: 27px 33px;
+  }
+  .platforms li { padding-inline: 14px; }
+  .platforms li:nth-child(3n) { padding-right: 0; border-right: 0; }
+  .platforms li:nth-child(3n+1) { padding-left: 0; }
+  .platforms img { width: 24px; height: 25px; max-width: 100%; }
+  .platforms span { font-size: 13px; }
+  .platform-wix span { font-size: 27px; }
+  .platform-wix img { width: 43px; height: 24px; }
+  .platform-squarespace span { font-size: 9px; }
+  .platform-shopify span { font-size: 18px; }
+  .platform-woocommerce img { width: 90px; height: 25px; }
+  .platform-woocommerce span { font-size: 9px; }
+  .footer-bottom .profession { max-width: 250px; font-size: 10px; }
+}
+
+@media (max-width: 480px) {
+  .platforms li { padding-inline: 8px; }
+  .platforms li.platform-woocommerce { gap: 3px; }
 }
