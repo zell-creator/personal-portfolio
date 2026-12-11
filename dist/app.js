@@ -279,8 +279,6 @@
     renderWebsiteTabs(moveFocus ? id : null);
   }
   renderWebsiteTabs();
-  document.querySelector('.cv-button').href = data.resume;
-  document.querySelector('.cv-button').download = data.resume.split('/').pop();
   document.querySelectorAll('.linkedin-link').forEach(link => { link.href = safeUrl(data.linkedin); });
 
   // A one-card step with wraparound works with any number of future projects.
