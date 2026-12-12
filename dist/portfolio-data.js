@@ -21,6 +21,8 @@ window.PORTFOLIO = {
     { name: 'Six String Consulting', image: 'assets/projects/six-string-consulting-home.webp', fullImage: 'assets/projects/full/six-string-consulting-home.webp', description: 'Website design.' },
     { name: 'Aimey AI', image: 'assets/projects/aimey-ai-home.webp', fullImage: 'assets/projects/full/aimey-ai-home.webp', description: 'Website design.' },
     { name: 'PB HAUS', image: 'assets/projects/pb-haus-home.webp', fullImage: 'assets/projects/full/pb-haus-home.webp', description: 'Website design.' },
+    { name: 'Subchondral Solutions, Inc.', image: 'assets/projects/subchondral-solutions-inc.jpg', fullImage: 'assets/projects/full/subchondral-solutions-inc.jpg', description: 'Healthcare website design.' },
+    { name: 'NaturaLife Labs', image: 'assets/projects/naturalife-labs.jpg', fullImage: 'assets/projects/full/naturalife-labs.jpg', description: 'E-commerce website design.' },
     { name: 'DoggieRescue', image: 'assets/projects/doggie-rescue.webp', fullImage: 'assets/projects/full/doggie-rescue.webp', description: 'Animal rescue website design.' },
     { name: 'Raleigh Orthopaedic', image: 'assets/projects/raleigh-orthopaedic.webp', fullImage: 'assets/projects/full/raleigh-orthopaedic.webp', description: 'Healthcare website design.' },
     { name: 'Effortless — Birthday & Anniversary Email', image: 'assets/projects/effortless-birthday-anniversary-email.jpg', fullImage: 'assets/projects/effortless-birthday-anniversary-email.jpg', description: 'Email design.' },
