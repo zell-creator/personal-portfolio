@@ -229,6 +229,12 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible {
   margin: 58px 0 35px 6px;
 }
 
+.hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+.hero-action { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 22px; border: 2px solid var(--aqua); border-radius: 8px; font: 700 14px/1.2 Roboto, Arial, sans-serif; letter-spacing: .04em; text-decoration: none; }
+.hero-action-primary { background: var(--aqua); color: #082c39; }
+.hero-action-secondary { background: #082c39; color: #fff; }
+.hero-action:hover { filter: brightness(1.12); }
+
 .hero-intro {
   font-size: clamp(18px,2.4vw,27px);
   line-height: 1.2;
