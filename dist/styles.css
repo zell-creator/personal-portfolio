@@ -2455,3 +2455,16 @@ body.lightbox-open {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Contact window */
+.contact-dialog { width: min(520px, calc(100% - 32px)); border: 1px solid #8bcbd0; border-radius: 20px; padding: 40px; background: #e5f7f8; color: #0a3642; box-shadow: 0 24px 70px #001b28aa; }
+.contact-dialog::backdrop { background: #001b28c9; }
+.contact-dialog h2 { margin: 0 35px 16px 0; font: 700 clamp(26px, 4vw, 34px)/1.15 Roboto, Arial, sans-serif; }
+.contact-dialog p { line-height: 1.5; }
+.contact-close { position: absolute; right: 18px; top: 12px; border: 0; background: transparent; color: #124c58; font-size: 32px; cursor: pointer; }
+.contact-email-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.contact-email-row input { flex: 1 1 210px; min-width: 0; padding: 12px; border: 1px solid #80bdc4; border-radius: 8px; background: #fff; color: #0a3642; font: inherit; }
+.contact-copy { min-height: 48px; padding: 12px 18px; border: 0; border-radius: 8px; background: #124c58; color: #fff; font-weight: 700; cursor: pointer; }
+.contact-status { min-height: 1.5em; margin: 8px 0; font-size: 14px; }
+.contact-mail { color: #124c58; font-weight: 700; }
+@media (max-width: 480px) { .contact-dialog { padding: 32px 22px; } .contact-copy { width: 100%; } }
